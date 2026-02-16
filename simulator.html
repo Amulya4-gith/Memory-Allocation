@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Memory Simulator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+</nav>
+
+<h2>Memory Simulator</h2>
+
+<input type="text" id="pname" placeholder="Process Name">
+<input type="number" id="psize" placeholder="Process Size">
+<button onclick="allocate()">Allocate</button>
+<button onclick="deallocate()">Deallocate</button>
+
+<div id="memory"></div>
+
+<script src="js/simulator.js"></script>
+</body>
+</html>
